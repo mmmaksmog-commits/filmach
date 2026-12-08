@@ -1,0 +1,4 @@
+# Только для regression_demo.py (мини-эксперимент). Для запуска app.py не нужны.
+pandas
+scikit-learn
+matplotlib
